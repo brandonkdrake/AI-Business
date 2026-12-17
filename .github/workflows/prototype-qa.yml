@@ -12,6 +12,12 @@ jobs:
         with:
           node-version: '22'
       - run: node prototype/test.cjs
+      - run: |
+          node self-service/package.cjs
+          cmp self-service/index.html evaluation-package/self-service/index.html
+          cmp self-service/sample.csv evaluation-package/self-service/sample.csv
+          cmp prototype/index.html evaluation-package/prototype/index.html
+          test -f evaluation-package/START.txt
   browser:
     if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
