@@ -30,5 +30,11 @@ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWid
 await page.goto(pathToFileURL(path.resolve(__dirname,'../site/index.html')).href);
 await page.screenshot({path:'mobile-site.png',fullPage:true});
 assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'mobile site overflow');
+await page.goto(pathToFileURL(path.resolve(__dirname,'../self-service/index.html')).href);
+assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'self-service mobile overflow');
+await page.screenshot({path:'mobile-self-service.png',fullPage:true});
+const templateDownload=page.waitForEvent('download');await page.getByRole('link',{name:'Download sample CSV template'}).click();
+const template=await templateDownload;assert.equal(require('node:fs').readFileSync(await template.path(),'utf8'),require('node:fs').readFileSync(path.resolve(__dirname,'../self-service/sample.csv'),'utf8'));
+await page.getByRole('link',{name:'Try the free sample demo'}).click();assert.equal(await page.locator('#spend').innerText(),'$20,850.00');
 assert.deepEqual(errors,[]);console.log('Browser acceptance assertions passed');
 }finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1});
