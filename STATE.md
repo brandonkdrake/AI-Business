@@ -1,6 +1,6 @@
 # Project state
 Date: 2026-12-17
 Phase: opportunity discovery
-Cycle 010 direct competitor review rejects generic cleaning bid calculator subscription: free and $19/month competitors already cover proposed functionality. Evidence research/010-competitive-gate.md. No BidPilot code built. VendorGuard preserved and paused.
-Next: screen three narrow self-service opportunities with direct competitor and free substitute evidence first; seek independent buyer pain and explicit switching reason; select only if differentiation plausible. Prioritize recurring value, low support and zero-cost prototype. Owner sales optional, majority unaided purchase target. No live data, paid services, deployment, checkout or outreach without approval.
-No paid services purchased; existing runner billing unverified. No independent background agents. Owner input needed: none.
+Cycle 011 screened document collection, construction change orders and Shopify payout reconciliation. Generic document collection and payout reconciliation rejected due to direct free/low-cost substitutes. Construction extra-work-to-invoice audit is a conditional research hypothesis only. Evidence research/011-opportunity-screen.md. No new product approved or built.
+Next: investigate independent buyer pain and direct substitutes for construction extra-work-to-invoice audit plus two adjacent narrow exception/reconciliation workflows; establish explicit switching reason before code. Preserve VendorGuard. Majority unaided purchase target. No paid services, live data, outreach, deployment or checkout without approval.
+No paid services purchased; runner billing unverified. No independent background agents. Owner input needed: none.
