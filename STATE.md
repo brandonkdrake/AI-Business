@@ -1,8 +1,8 @@
 # Project state
 Date: 2026-12-17
-Phase: bounded prototype experiment
+Phase: prototype QA
 Incremental cash spend: $0
-Completed: competitor and anecdotal pain validation, documented in research/002-validation.md. Generic renewal tracker rejected; managed expense intelligence service chosen as conditional experiment.
-Next: implement local static synthetic CSV prototype, tests and demo instructions per research/002-validation.md. Verify actual execution before claiming tests passed. Then landing page and sales materials.
-Pilot hypothesis: $199 setup + $149/month, up to 50 records; target independent multi-location service businesses. Demand and differentiation unverified. Owner-led validation after demo; no external outreach or real data yet.
-Blockers: no buyer interviews, no independent background agents. Owner input needed now: none.
+Completed: local static prototype/index.html, regression harness prototype/test.cjs, prototype/README.md committed. CSV intake, filters, date buckets, exposure and export implemented. Tests authored but not executed; browser not verified.
+Next: execute exact committed files using Node and browser or GitHub CI; harden CSV malformed quoting, row limits, money precision, and export safety; verify UI and update evidence. Then build landing page and sales package.
+Pilot hypothesis: $199 setup + $149/month, up to 50 records; independent multi-location service businesses. Demand unverified. No live customer data or production deployment.
+Blockers: no buyer interviews, no independent background agents, no executed QA yet. Owner input needed now: none.
