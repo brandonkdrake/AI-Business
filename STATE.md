@@ -1,5 +1,5 @@
 # Project state
 Date: 2026-12-17
 Phase: simplified-input opportunity discovery
-Cycle 015 revised RevenueRecover exact blobs passed 12 assertions locally. Official export documentation confirms CSV invoice schedule availability but not compatible paired due/allocated data; QuickBooks summary loses detail. Pause RevenueRecover and preserve code. Evidence qa/015-feasibility.md. No UI built.
-Next: screen three specific single-input file validation/preflight workflows with independent buyer pain and direct free substitutes; prioritize immediate self-guided value, recurring usage, zero-cost offline prototype. No live data, paid services, outreach, deployment or checkout without approval. Preserve VendorGuard and RevenueRecover. No paid services purchased; runner billing unverified; no independent background agents. Owner input needed: none.
+Cycle 016 screened Shopify CSV, Google Merchant feed and Amazon listing preflight; generic concepts rejected due to direct free or native substitutes. research/016-preflight-screen.md records sources and limits. No new code.
+Next: timebox one screen outside commerce, focused on specific paid professional deliverables with single-input workflows; choose bounded differentiated experiment or recommend owner validation before further code. Preserve existing prototypes. Majority unaided purchase target. No live data, paid services, outreach, deployment or checkout without approval. No paid services purchased; runner billing unverified; no independent background agents. Owner input needed: none currently.
