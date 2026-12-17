@@ -1,8 +1,8 @@
 # Project state
 Date: 2026-12-17
-Phase: prototype QA
-Incremental cash spend: $0 authorized; no paid services purchased.
-Completed: static prototype and regression harness; strict CSV parsing, 50-record cap, integer-cent totals, clearer exposure label, expanded tests, GitHub Actions workflow. See qa/004-review.md.
-Next: verify actual CI run or execute exact committed files locally, browser interaction/visual QA, spreadsheet export safety, fix defects. Then landing page and sales materials. Workflow push lookup returned no runs; do not claim tests passed. No paid runner usage authorized.
-Pilot hypothesis: $199 setup + $149/month, up to 50 records; independent multi-location service businesses. Demand unverified. No live customer data or production deployment.
-Blockers: no buyer interviews, no independent background agents, no executed QA evidence. Owner input needed now: none.
+Phase: browser QA and commercial preparation
+Incremental cash spend: no paid services purchased; runner billing not independently verified.
+Completed: core regression suite verified successful in GitHub Actions run 50089610820 at commit 04406ad5ff2e169415f5b422af9d4309a4f8b061. Evidence qa/005-evidence.md. Draft offline landing page site/index.html created.
+Next: execute browser interaction and visual QA on exact prototype and landing page; verify export behavior, fix issues; prepare pilot sales package and delivery SOP. No deployment or paid services without approval.
+Pilot hypothesis: $199 setup + $149/month, up to 50 records. Demand unverified. No real customer data. Working name not cleared.
+Blockers: browser QA, spreadsheet interoperability, buyer validation, production security; no independent background agents. Owner input needed now: none.
