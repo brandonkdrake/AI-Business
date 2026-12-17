@@ -1,0 +1,9 @@
+# Pilot sales and delivery playbook
+Status: internal draft, not approved for live customer data or sales release.
+Target: independent 2–10 location service businesses, owner or operations manager, 20–50 vendor records. Start with one vertical after interviews. No employer customer lists.
+Discovery: How do you track notice deadlines? Tell me about the last missed or rushed decision. Who owns the process? How much time does it take? What do you pay today? Would a managed monthly decision brief be worth $149/month plus $199 setup? Ask for concrete examples, not confidential contracts.
+Demo: open site/index.html, click synthetic demo, show annual spend $20,850 and notice exposure $18,600 (not savings), filter North, show unknown dates, change as-of date, export CSV. Explain no live alerts or customer portal yet.
+Offer hypothesis: $199 setup, $149 monthly, max 50 records, one monthly review, customer-confirmed dates and costs. No savings guarantees, legal interpretation, automatic cancellation, or 24/7 monitoring. Do not accept payment or data until secure delivery process and terms approved.
+Delivery SOP after approval: agree scope and secure intake; validate records and obtain customer confirmation; generate report; review overdue, 0–30, 31–60, 61–90 and unknown dates; deliver securely to authorized contact; log decisions and time spent. Customer owns decisions. No email attachment of sensitive data by default.
+Validation: 10 qualified interviews, 3 concrete pain cases, 2 willing paid pilots, <=60 minutes monthly delivery per account. Track objections and competitor alternatives. Stop or pivot if thresholds fail.
+Draft outreach (owner sends only): Hi [Name], I'm testing a managed vendor expense review for multi-location businesses. It helps organize renewal notice dates and highlights upcoming decisions. Would you be open to a 15-minute conversation about how you handle that today?
