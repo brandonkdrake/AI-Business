@@ -1,6 +1,6 @@
 # Project state
 Date: 2026-12-17
-Phase: opportunity discovery
-Cycle 011 screened document collection, construction change orders and Shopify payout reconciliation. Generic document collection and payout reconciliation rejected due to direct free/low-cost substitutes. Construction extra-work-to-invoice audit is a conditional research hypothesis only. Evidence research/011-opportunity-screen.md. No new product approved or built.
-Next: investigate independent buyer pain and direct substitutes for construction extra-work-to-invoice audit plus two adjacent narrow exception/reconciliation workflows; establish explicit switching reason before code. Preserve VendorGuard. Majority unaided purchase target. No paid services, live data, outreach, deployment or checkout without approval.
+Phase: bounded revenue reconciliation experiment
+Cycle 012 researched construction, freight and dunning; rejected generic freight/dunning. Construction exact-key audit conditional; differentiation and exports unverified. Created experiments/revenue-recovery/core.cjs and test.cjs; tests authored, not executed. Evidence research/012-revenue-recovery.md.
+Next: run exact regression locally or included CI, compare spreadsheet baseline and real public export schemas, assess direct audit competitors. Only then build self-guided UI if plausible. No live data, paid services, outreach, deployment or checkout without approval. Preserve VendorGuard.
 No paid services purchased; runner billing unverified. No independent background agents. Owner input needed: none.
